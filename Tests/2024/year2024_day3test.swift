@@ -1,9 +1,8 @@
-import AoC
+import Library
 import Testing
+@testable import Year2024
 
-@testable import Days
-
-@Suite struct Day3Test {
+@Suite struct Year2024_Day3Test {
   @Test("Parser Parses") func day3LazyParser() {
     let result = Day3.Parser.parse(from: "adon't()bdon't()cdo()ddo()e")
     #expect(result == "ade")
@@ -12,7 +11,7 @@ import Testing
   @Test(
     "Day 3 Part 1",
     arguments: zip(
-      ["data/day3/demo.txt", "data/day3/input.txt"],
+      ["data/2024/day3/demo.txt", "data/2024/day3/input.txt"],
       [161, 173_419_328]
     )
   ) func day3Part1(
@@ -26,7 +25,7 @@ import Testing
   @Test(
     "Day 3 Part 2",
     arguments: zip(
-      ["data/day3/demo_2.txt", "data/day3/input.txt"],
+      ["data/2024/day3/demo_2.txt", "data/2024/day3/input.txt"],
       [48, 90_669_332]
     )
   ) func day3Part2(

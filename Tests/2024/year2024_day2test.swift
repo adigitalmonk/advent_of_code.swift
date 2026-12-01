@@ -1,12 +1,12 @@
-import AoC
-import Days
+import Library
 import Testing
+import Year2024
 
-@Suite struct Day2Test {
+@Suite struct Year2024_Day2Test {
   @Test(
     "Day 2 Part 1",
     arguments: zip(
-      ["data/day2/demo.txt", "data/day2/input.txt"],
+      ["data/2024/day2/demo.txt", "data/2024/day2/input.txt"],
       [2, 383]
     )
   ) func day2Part1(
@@ -20,7 +20,7 @@ import Testing
   @Test(
     "Day 2 Part 2",
     arguments: zip(
-      ["data/day2/demo.txt", "data/day2/input.txt"],
+      ["data/2024/day2/demo.txt", "data/2024/day2/input.txt"],
       [4, 436]
     )
   ) func day2Part2(
