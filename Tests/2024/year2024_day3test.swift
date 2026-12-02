@@ -1,5 +1,6 @@
 import Library
 import Testing
+
 @testable import Year2024
 
 @Suite struct Year2024_Day3Test {
